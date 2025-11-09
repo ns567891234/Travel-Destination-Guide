@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adventure Destination Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Adventure Destination Planner</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#planner">Plan Your Trip</a>
+      <a href="#destinations">Top Destinations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Find Your Next Adventure</h2>
+      <p class="asdf">Explore the world’s most thrilling destinations and plan your dream trip today!</p>
+      <a href="#planner" class="btn">Start Planning</a>
+    </div>
+  </section>
+  <section id="planner" class="planner">
+    <h2>Plan Your Adventure</h2>
+
+    <div class="back">
+      <p class="qoutes">"A journey of a thousand miles must begin with a single step"</p>
+    </div>
+
+
+    <form>
+      <label for="destination">Destination Type:</label>
+      <select id="destination" name="destination">
+        <option value="mountains">Mountains</option>
+        <option value="beach">Beach</option>
+        <option value="forest">Forest</option>
+        <option value="desert">Desert</option>
+      </select>
+
+      <label for="duration">Duration:</label>
+      <select id="duration" name="duration">
+        <option value="3">3 Days</option>
+        <option value="5">5 Days</option>
+        <option value="7">1 Week</option>
+        <option value="10">10 Days+</option>
+      </select>
+
+      <label for="activity">Preferred Activity:</label>
+      <select id="activity" name="activity">
+        <option value="hiking">Hiking</option>
+        <option value="diving">Diving</option>
+        <option value="camping">Camping</option>
+        <option value="safari">Safari</option>
+      </select>
+      <button type="submit" class="btn">Find Adventures</button>
+    </form>
+  </section>
+
+
+  <section id="destinations" class="destinations">
+    <h2>Top Adventure Destinations</h2>
+    <div class="destination-grid">
+      <div class="card">
+        <img src="https://as1.ftcdn.net/v2/jpg/05/48/22/98/1000_F_548229813_bPDphOQr8nGfuX4mbbWLUvxue1OzEuus.jpg" alt="Mountain Trek" />
+        <h3>Himalayan Trek</h3>
+        <p>Challenge yourself with the breathtaking mountain trails of Nepal.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Beach Paradise" />
+        <h3>Bali Surf Escape</h3>
+        <p>Ride the waves and relax on the tropical beaches of Indonesia.</p>
+      </div>
+
+      <div class="card">
+        <img src="http://indiathrills.com/wp-content/uploads/2022/07/1587654220_shutterstock_1031806723.jpg.jpg" alt="Safari Adventure" />
+        <h3>Shri Kedarnath Dham</h3>
+        <p>Witness the beauty of lord "Shiva".</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Adventure Destination Planner | Designed by Nagesh Sharma.</p>
+  </footer>
+
+</body>
+</html>
